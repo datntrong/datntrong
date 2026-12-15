@@ -1,9 +1,5 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2980,100:26d0ce&height=170&section=header&text=Dat%20Nguyen%20Trong&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=AI%20for%20software%20testing%20%C2%B7%20LLM%20agents&descAlignY=58&descSize=16" alt="Dat Nguyen Trong" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=26D0CE&center=true&vCenter=true&width=560&lines=Tests+that+compile.;Tests+that+run.;Tests+that+mean+something." alt="Making machines write tests we can actually run" />
-</p>
-
 AI for software engineering — making LLMs and agents genuinely useful for testing: unit tests that compile, run and cover the code under test.
 
 Research assistant at the Software Quality Assurance Laboratory (RD320), VNU-UET, Hanoi · MSc in Software Engineering (High Distinction, VinIF scholar) · Senior AI Engineer at Viettel Telecom.
@@ -88,7 +84,3 @@ Research assistant at the Software Quality Assurance Laboratory (RD320), VNU-UET
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datntrong/datntrong/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/datntrong/datntrong/output/github-snake.svg" alt="Snake eating my contribution graph" />
 </picture>
-
----
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
